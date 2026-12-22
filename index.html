@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy New Year 2027 | Tushar Basak</title>
+    <title>Happy New Year | Tushar Basak</title>
     <!-- Description for Search Engines -->
     <meta name="description" content="A special New Year wish from Tushar Basak. Experience the fireworks and celebration!">
     
     <!-- Open Graph / SEO (Social Media Previews) -->
-    <meta property="og:title" content="Happy New Year 2027 | Tushar Basak">
+    <meta property="og:title" content="Happy New Year | Tushar Basak">
     <meta property="og:description" content="A special New Year wish from Tushar Basak. Experience the fireworks and celebration!">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="cover.png"> <!-- Placeholder/Reminder to user -->
-    <meta property="og:url" content="https://tusharbasak.com"> <!-- Placeholder -->
+    <meta property="og:image" content="https://tusharbasak97.github.io/NewYear/cover.png">
+    <meta property="og:url" content="https://tusharbasak97.github.io/NewYear/">
+    <link rel="canonical" href="https://tusharbasak97.github.io/NewYear/">
     
     <!-- Branding -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -22,10 +23,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Outfit:wght@200;300;400;600&display=swap" rel="stylesheet">
     
-    <!-- Styles & Scripts -->
-    <link rel="stylesheet" href="style.css">
+    <!-- Preload & Styles -->
     <link rel="preload" href="style.css" as="style">
     <link rel="preload" href="script.js?v=2" as="script">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <!-- Visual Layers: Background used for trails/glitter, Foreground for sharp particles -->
@@ -43,9 +44,9 @@
     <!-- Main Content Card: Glassmorphism Effect -->
     <main class="glass-card">
         <header>
-            <p class="subtitle">From Tushar Basak</p>
+            <p class="subtitle">From <a href="https://tusharbasak.vercel.app/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Tushar Basak</a></p>
             <h1 id="greeting">Happy New Year</h1>
-            <h2 id="year">2027</h2>
+            <h2 id="year" class="hidden"></h2>
         </header>
         
         <!-- Countdown Container (Hidden during celebration mode) -->
