@@ -7,7 +7,7 @@
 
 Interactive dual-canvas HTML5 fireworks and countdown web experience featuring Web Crypto randomness (`window.crypto.getRandomValues`), procedural Web Audio synthesis, OKLCH glassmorphism, `cover.png` social metadata, and `?name=` URL personalization.
 
-- **Live Demo:** [tusharbasak97.github.io/NewYear](https://tusharbasak97.github.io/NewYear/)
+- **Live Demo:** [new-year-delta-eight.vercel.app](https://new-year-delta-eight.vercel.app/)
 - **Main Portfolio:** [tusharbasak.vercel.app](https://tusharbasak.vercel.app/) ([bit.ly/tusharwebsite](https://bit.ly/tusharwebsite))
 - **Link in Bio:** [tusharbasak97.github.io/link-in-bio-website-dark](https://tusharbasak97.github.io/link-in-bio-website-dark/)
 - **LinkedIn:** [linkedin.com/in/tusharbasak97](https://www.linkedin.com/in/tusharbasak97/)
